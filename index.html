@@ -2,18 +2,18 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Malvisha Patel | Power BI Dashboards, Google Apps Script Automation, Web Apps &amp; CRM</title>
 <meta name="description" content="Malvisha Patel is a data analyst with 5+ years of experience building Power BI and Excel/Google Sheets dashboards, Google Apps Script automation, web apps and CRM systems. Remote, India.">
 <meta name="author" content="Malvisha Patel">
 <meta name="theme-color" content="#FBF4EA">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Malvisha Patel | Dashboards &amp; Business Automation">
-<meta property="og:description" content="Power BI dashboards, Google Apps Script automation, web apps and CRM for growing businesses. 5+ years of experience. Remote, India.">
+<meta property="og:description" content="Malvisha Patel is a data analyst with 5+ years of experience building Power BI and Excel/Google Sheets dashboards, Google Apps Script automation, web apps and CRM systems. Remote, India.">
 <meta property="og:locale" content="en_IN">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Malvisha Patel | Dashboards &amp; Business Automation">
-<meta name="twitter:description" content="Power BI dashboards, Google Apps Script automation, web apps and CRM for growing businesses.">
+<meta name="twitter:description" content="Malvisha Patel is a data analyst with 5+ years of experience building Power BI and Excel/Google Sheets dashboards, Google Apps Script automation, web apps and CRM systems. Remote, India.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23B4482A'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23FFF6EA'%3EMP%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -437,6 +437,134 @@ a[href="#quote"]{cursor:pointer}
   .tbl td,.tbl th{padding-inline:4px}
   details{padding:0 18px}
 }
+
+/* ===== v2 additions ===== */
+body{padding-bottom:0}
+/* hero (home) */
+.hero{padding:48px 0 28px}
+.hero .eyebrow{margin-bottom:6px}
+.hero h1{font-size:clamp(2.7rem,6.2vw,4.8rem);margin:14px 0 14px;letter-spacing:-.02em}
+.statement{font-family:var(--serif);font-weight:500;font-size:clamp(1.3rem,2.5vw,1.85rem);line-height:1.25;color:var(--brown);max-width:30ch;margin-bottom:18px}
+.statement em{font-style:italic;color:var(--terra)}
+.hero .lead{font-size:1.1rem}
+.hero-art{height:430px}
+/* slim stats line */
+.stats-line{display:flex;flex-wrap:wrap;justify-content:center;margin-top:40px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 10px;box-shadow:var(--shadow)}
+.stats-line .sl{flex:1 1 0;display:flex;align-items:baseline;justify-content:center;gap:9px;padding:12px 14px;color:var(--muted);font-size:.95rem;font-weight:500;white-space:nowrap}
+.stats-line .sl+.sl{border-left:1px solid var(--line)}
+.stats-line b{font-family:var(--serif);font-size:1.55rem;font-weight:600;color:var(--terra);line-height:1}
+/* home services */
+.svc p{flex:none;margin-bottom:0}
+.svc ul{margin:14px 0 22px;flex:1;align-content:flex-start}
+.svc .btn{align-self:flex-start}
+.btn-ghost.btn-sm{border-width:1.5px}
+.svc:hover .btn-ghost{background:var(--brown);color:var(--cream)}
+/* compact "how we work" */
+.sec.compact{padding:56px 0 64px}
+.sec.compact .sec-head{margin-bottom:28px}
+.sec.compact .sec-head h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin:10px 0 8px}
+.sec.compact .sec-head p{font-size:1rem}
+.sec.compact .ww{padding-bottom:18px}
+.sec.compact .ww .node{width:52px;height:52px;margin-bottom:14px}
+.sec.compact .ww .node .ico{width:22px;height:22px}
+.sec.compact .ww h3{font-size:1.05rem;margin-bottom:6px}
+.sec.compact .ww p{font-size:.86rem;line-height:1.5}
+.sec.compact .ww-line{top:26px}
+.sec.compact .ww-cards{margin-top:16px;gap:14px}
+.sec.compact .ww-card{padding:16px 22px}
+.sec.compact .ww-card .ic{width:44px;height:44px}
+.sec.compact .ww-card h3{font-size:1.05rem}
+.sec.compact .ww-card p{font-size:.9rem}
+/* service pages */
+.crumb{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--terra-d);font-weight:600;font-size:.92rem;text-decoration:none}
+.crumb .ico{transform:rotate(180deg);width:1em;height:1em}
+.crumb:hover{color:var(--terra)}
+.svc-hero{padding:20px 0 40px}
+.svc-hero h1{font-size:clamp(2.2rem,4.6vw,3.6rem);margin:14px 0 18px}
+.svc-hero .lead{max-width:52ch}
+.svc-hero .hero-art{height:360px}
+.svc-hero .arch .big-mono{top:70px;width:150px;height:150px}
+.svc-hero .arch .big-mono .ico{width:68px;height:68px;stroke-width:1.5}
+.svc-hero .f1{top:34px}.svc-hero .f2{top:196px}
+.svc-hero .f1{width:224px}.svc-hero .f3{width:232px}
+.f-tools b{font-size:1.02rem;font-family:var(--sans);font-weight:700}
+.sec.tight{padding:56px 0}
+.prob-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prob{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px;box-shadow:var(--shadow)}
+.prob .ic{width:44px;height:44px;border-radius:14px;background:var(--peach);color:var(--terra-d);display:grid;place-items:center;margin-bottom:14px}
+.prob h3{font-size:1.1rem;margin-bottom:8px;line-height:1.25}
+.prob p{font-size:.93rem;color:var(--muted)}
+.get-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:start}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+.panel h3{font-size:1.35rem;margin-bottom:16px}
+.checks{list-style:none;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-size:.98rem}
+.checks .tick{margin-top:2px}
+.panel.sand{background:var(--sand);border-color:var(--sand-d);box-shadow:none}
+.panel .chip.t{font-size:.9rem;padding:6px 13px}
+.panel .chips{gap:9px}
+.panel .note{margin-top:18px;font-size:.88rem;color:var(--muted)}
+.svc-cta{padding:20px 0 56px}
+.svc-cta .contact-box{padding:56px 32px}
+.others{padding:0 0 40px}
+.others h2{font-size:clamp(1.5rem,2.6vw,2rem);margin-bottom:18px}
+.o-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.o-card{display:flex;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;text-decoration:none;min-height:76px;transition:transform .2s,border-color .2s}
+.o-card:hover{transform:translateY(-3px);border-color:var(--coral)}
+.o-card .ic{width:44px;height:44px;flex:none;border-radius:14px;background:var(--peach);color:var(--terra-d);display:grid;place-items:center}
+.o-card b{font-family:var(--serif);font-size:1.05rem;font-weight:600;line-height:1.25;display:block}
+.o-card small{color:var(--terra-d);font-weight:600;font-size:.82rem}
+.work-head{margin-bottom:30px}
+/* footer: big tap targets */
+footer{padding:0 0 calc(116px + env(safe-area-inset-bottom,0px))}
+footer .wrap.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px 24px}
+.foot-contact{display:flex;flex-wrap:wrap;gap:12px}
+.foot-btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 20px;border:1.5px solid var(--sand-d);border-radius:999px;background:var(--paper);color:var(--brown);font-weight:600;font-size:.98rem;text-decoration:none;transition:background .2s,border-color .2s}
+.foot-btn:hover{border-color:var(--coral);background:#FFF3E6;color:var(--terra-d)}
+.foot-btn .ico{color:var(--terra);width:1.3em;height:1.3em}
+.contact-links a{min-height:48px}
+.contact-links a.contact-mail{border-bottom:0;padding:0 8px;text-decoration:underline;text-decoration-color:rgba(244,183,159,.5);text-underline-offset:5px}
+/* decorative circles must never sit over the contact links */
+.contact-box::before,.contact-box::after{pointer-events:none;z-index:0}
+.contact-box>*{position:relative;z-index:1}
+/* WhatsApp floating button */
+.wa{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;z-index:60;box-shadow:0 10px 26px -6px rgba(18,140,70,.65),0 2px 6px rgba(0,0,0,.18);transition:transform .2s,box-shadow .2s;text-decoration:none}
+.wa:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 14px 30px -6px rgba(18,140,70,.7),0 2px 6px rgba(0,0,0,.2)}
+.wa svg{width:32px;height:32px;fill:currentColor;stroke:none}
+html.lock .wa{display:none}
+@media (max-width:1060px){
+  .prob-grid{grid-template-columns:repeat(2,1fr)}
+  .get-grid{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .svc-hero .hero-art{height:320px}
+  .o-grid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hero{padding:26px 0 20px}
+  .hero-art{height:340px}
+  .stats-line{display:grid;grid-template-columns:1fr 1fr;border-radius:24px;padding:6px 4px;margin-top:28px}
+  .stats-line .sl{padding:13px 8px;white-space:normal;justify-content:flex-start;padding-left:18px}
+  .stats-line .sl+.sl{border-left:0}
+  .stats-line .sl:nth-child(even){border-left:1px solid var(--line)}
+  .stats-line .sl:nth-child(n+3){border-top:1px solid var(--line)}
+  .prob-grid{grid-template-columns:1fr}
+  .panel{padding:22px 20px}
+  .svc-hero .hero-art{height:290px}
+  .svc-hero .arch .big-mono{width:116px;height:116px;top:60px}
+  .svc-hero .arch .big-mono .ico{width:54px;height:54px}
+  .svc-cta .contact-box{padding:44px 20px}
+  .sec.tight{padding:44px 0}
+  footer .wrap.foot{flex-direction:column;align-items:stretch;gap:14px}
+  .foot-copy{order:2;text-align:center}
+  .foot-contact{flex-direction:column;gap:10px}
+  .foot-btn{width:100%;min-height:52px;justify-content:flex-start;padding:12px 20px;font-size:1rem}
+  .contact-links a{min-height:48px}
+  .contact-links a.contact-mail{padding:0 10px}
+  .wa{width:56px;height:56px}
+}
+@media (prefers-reduced-motion:reduce){.wa{transition:none}}
+
 </style>
 </head>
 <body>
@@ -473,33 +601,33 @@ a[href="#quote"]{cursor:pointer}
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
   </defs>
 </svg>
-
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Malvisha Patel, home"><span class="mono" aria-hidden="true">MP</span>Malvisha Patel</a>
     <nav aria-label="Main"><ul>
       <li><a href="#services">Services</a></li>
-      <li><a href="#work">Work</a></li>
       <li><a href="#process">How we work</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul></nav>
     <a class="btn btn-primary btn-sm" href="#quote" data-quote="">Get a free quote</a>
   </div>
 </header>
 
 <main id="main">
-<!-- 1. HERO -->
+<!-- HERO -->
 <section class="hero" id="top">
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <h1>Dashboards &amp; automation that run your business, with <em>web apps &amp; CRM</em> to match.</h1>
-        <p class="lead">I'm Malvisha, a data analyst who turns scattered spreadsheets and repetitive routines into clear Power BI, Excel and Google Sheets dashboards, and Google Apps Script automation that quietly does the busywork. When you need more, I also build custom web apps and CRM systems on the MERN stack.</p>
+        <h1>Malvisha Patel</h1>
+        <p class="statement">Dashboards &amp; automation that run your business, with <em>web apps &amp; CRM</em> to match.</p>
+        <p class="lead">I turn scattered spreadsheets and repetitive routines into clear Power BI, Excel and Google Sheets dashboards and Google Apps Script automation. When you need more, I build custom web apps and CRM systems too.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#quote" data-quote="">Get a free quote <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-ghost" href="#work">See my work</a>
+          <a class="btn btn-ghost" href="#services">See services</a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -518,395 +646,58 @@ a[href="#quote"]{cursor:pointer}
       </div>
     </div>
 
-    <div class="stats" role="list" aria-label="Highlights">
-      <div class="stat rv" role="listitem"><div class="num">5+</div><div class="lbl">Years Experience</div>
-        <svg class="spark" viewBox="0 0 64 30" aria-hidden="true"><polyline points="2,26 16,20 28,22 42,10 62,3" fill="none" stroke="#E58A6F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="stat rv" role="listitem"><div class="num">35+</div><div class="lbl">Dashboards Built</div>
-        <svg class="spark" viewBox="0 0 64 30" aria-hidden="true"><g fill="#E58A6F"><rect x="2" y="16" width="8" height="12" rx="2"/><rect x="16" y="9" width="8" height="19" rx="2"/><rect x="30" y="13" width="8" height="15" rx="2"/><rect x="44" y="3" width="8" height="25" rx="2"/></g></svg></div>
-      <div class="stat rv" role="listitem"><div class="num">10+</div><div class="lbl">Clients</div>
-        <svg class="spark" viewBox="0 0 64 30" aria-hidden="true"><g fill="#E58A6F"><circle cx="14" cy="15" r="9"/><circle cx="36" cy="15" r="9" opacity=".7"/><circle cx="56" cy="15" r="6" opacity=".45"/></g></svg></div>
-      <div class="stat rv" role="listitem"><div class="num">5+</div><div class="lbl">Industries</div>
-        <svg class="spark" viewBox="0 0 64 30" aria-hidden="true"><g fill="none" stroke="#E58A6F" stroke-width="5"><circle cx="30" cy="15" r="9" stroke-dasharray="14 60" transform="rotate(-90 30 15)"/><circle cx="30" cy="15" r="9" stroke-dasharray="14 60" stroke-dashoffset="-17" opacity=".7" transform="rotate(-90 30 15)"/><circle cx="30" cy="15" r="9" stroke-dasharray="14 60" stroke-dashoffset="-34" opacity=".45" transform="rotate(-90 30 15)"/></g></svg></div>
+    <div class="stats-line rv" role="list" aria-label="Highlights">
+      <div class="sl" role="listitem"><b>5+</b> years</div>
+      <div class="sl" role="listitem"><b>35+</b> dashboards</div>
+      <div class="sl" role="listitem"><b>10+</b> clients</div>
+      <div class="sl" role="listitem"><b>5+</b> industries</div>
     </div>
   </div>
 </section>
 
-<!-- 2. INDUSTRIES -->
-<section class="ind" aria-label="Industries served">
-  <div class="wrap">
-    <div class="ind-box rv">
-      <div class="ind-label">Industries I build for</div>
-      <div class="badges">
-        <span class="badge">Manufacturing</span><span class="badge">Engineering</span><span class="badge">Trading</span><span class="badge">Retail</span><span class="badge">Finance</span>
-      </div>
-      <div class="ind-label" style="margin-top:4px">Dashboard areas</div>
-      <div class="badges">
-        <span class="badge soft">Sales</span><span class="badge soft">Supply Chain</span><span class="badge soft">Operations</span><span class="badge soft">Procurement</span><span class="badge soft">Inventory</span><span class="badge soft">Projects</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 3. SERVICES -->
-<section class="sec" id="services">
+<!-- SERVICES -->
+<section class="sec" id="services" style="padding-top:56px">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">Services</span>
       <h2>Four ways I can take work off your plate</h2>
-      <p>Tell me what's slowing your team down. I'll suggest the simplest solution and quote it for free.</p>
+      <p>Tell me what's slowing your team down. I'll suggest the simplest solution and quote it for free. Open a service to see the details and my related work.</p>
     </div>
     <div class="svc-grid">
       <article class="svc lead-svc rv">
         <div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-dash"/></svg></div>
         <h3>Power BI Dashboards &amp; Reporting</h3>
-        <p>See your whole business in one view. Interactive KPI dashboards with filters and drill-through, built end-to-end, from your raw data to a published report your team can trust.</p>
+        <p>See your whole business in one view with interactive KPI dashboards, built end-to-end from your raw data to a published report.</p>
         <ul><li>DAX</li><li>Power Query</li><li>SQL Server</li><li>Fabric</li></ul>
-        <a class="link" href="#quote" data-quote="Power BI Dashboards &amp; Reporting">Get a free quote <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost btn-sm" href="power-bi-dashboards.html" aria-label="Get more details: Power BI Dashboards &amp; Reporting">Get more details <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
-      <article class="svc rv">
+      <article class="svc  rv">
         <div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg></div>
         <h3>Excel &amp; Google Sheets Dashboards &amp; Trackers</h3>
-        <p>Simple, structured trackers your team will actually use: stock, attendance, sales and more, with clean data entry, smart alerts and summaries built in.</p>
+        <p>Simple, structured trackers for stock, attendance, sales and more, with clean data entry, smart alerts and summaries.</p>
         <ul><li>Formulas</li><li>Pivot tables</li><li>Validation</li><li>Alerts</li></ul>
-        <a class="link" href="#quote" data-quote="Excel &amp; Google Sheets Dashboards &amp; Trackers">Get a free quote <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost btn-sm" href="excel-google-sheets-dashboards.html" aria-label="Get more details: Excel &amp; Google Sheets Dashboards &amp; Trackers">Get more details <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
       <article class="svc lead-svc rv">
         <div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg></div>
         <h3>Google Apps Script Automation</h3>
-        <p>Hand the repetitive work to Google Workspace. Emails, reminders, reports, approvals and documents that run on their own, so your team spends time on real work.</p>
+        <p>Hand repetitive work to Google Workspace: emails, reminders, reports, approvals and documents that run on their own.</p>
         <ul><li>Gmail</li><li>Sheets</li><li>Forms</li><li>Drive</li></ul>
-        <a class="link" href="#quote" data-quote="Google Apps Script Automation">Get a free quote <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost btn-sm" href="google-apps-script-automation.html" aria-label="Get more details: Google Apps Script Automation">Get more details <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
-      <article class="svc rv">
+      <article class="svc  rv">
         <div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></div>
         <h3>Custom Web Apps &amp; CRM (MERN)</h3>
-        <p>Tailored business apps and CRM systems that keep customers, leads and follow-ups in one organised place, shaped around how your team already works.</p>
+        <p>Tailored business apps and CRM systems that keep customers, leads and follow-ups in one organised place.</p>
         <ul><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li></ul>
-        <a class="link" href="#quote" data-quote="Custom Web Apps &amp; CRM">Get a free quote <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost btn-sm" href="web-apps-crm.html" aria-label="Get more details: Custom Web Apps &amp; CRM (MERN)">Get more details <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       </article>
     </div>
   </div>
 </section>
 
-<!-- 4. WORK -->
-<section class="sec" id="work" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <span class="eyebrow">Selected work</span>
-      <h2>Problems I've solved, and how</h2>
-      <p>Each project below shows the problem, what I built, the tools involved and the value it brought. Visuals are demos made with sample data, never client data.</p>
-    </div>
-
-    <!-- Case 1: Power BI -->
-    <article class="case rv" id="case-powerbi">
-      <div class="case-text">
-        <div class="case-top"><span class="tag">Dashboards</span><span class="tag alt">Multi-industry</span></div>
-        <h3>Power BI Dashboard Development</h3>
-        <p class="audience">For businesses in manufacturing, engineering, trading, retail, finance and more.</p>
-        <div class="blk"><h4>The problem</h4><p>Business data lives in many places: Excel files, databases and business apps. Teams struggle to bring it together, track KPIs, spot trends and produce timely reports, and manual reporting eats up time.</p></div>
-        <div class="blk"><h4>What I built</h4><p>Interactive dashboards and reporting solutions shaped around each business and its industry-specific KPIs, including:</p>
-          <ul>
-            <li>Executive KPI dashboards</li>
-            <li>Sales &amp; revenue performance</li>
-            <li>Financial reporting &amp; profitability</li>
-            <li>Inventory, manufacturing &amp; production monitoring</li>
-            <li>Project tracking, supply chain &amp; procurement</li>
-            <li>Employee &amp; operational reporting</li>
-            <li>Actual vs planned and trend analysis</li>
-            <li>Drill-through reports and automated data transformation</li>
-          </ul></div>
-        <div class="blk"><h4>Tools</h4><div class="chips"><span class="chip t">Power BI Desktop &amp; Service</span><span class="chip t">DAX</span><span class="chip t">Power Query</span><span class="chip t">SQL Server</span><span class="chip t">Excel</span><span class="chip t">Microsoft Fabric</span><span class="chip t">SharePoint</span></div></div>
-        <div class="blk"><h4>Business value</h4><p>Raw data becomes clear insight. Management gets better visibility into performance, can monitor KPIs and spot issues early, and relies less on repetitive manual reporting, so decisions are backed by data.</p></div>
-        <div class="blk"><h4>My role</h4><p>End-to-end: requirements, data extraction, data modelling, Power Query transformations, DAX, dashboard design, validation and publishing.</p></div>
-      </div>
-      <div class="case-vis">
-        <span class="vis-label">Demo with sample data</span>
-        <div class="vis"><svg viewBox="0 0 640 420" role="img" aria-label="Sample Power BI style dashboard with KPI tiles, an actual versus planned bar chart, a trend line and a category donut. Demo with sample data." xmlns="http://www.w3.org/2000/svg" font-family="Inter,Arial,sans-serif">
-<rect x="1" y="1" width="638" height="418" rx="14" fill="#FFFBF5" stroke="#E8D6BF"/>
-<circle cx="22" cy="22" r="5" fill="#E58A6F"/><circle cx="40" cy="22" r="5" fill="#F0C987"/><circle cx="58" cy="22" r="5" fill="#B9C79F"/>
-<text x="84" y="27" font-size="13" font-weight="700" fill="#3A2417">Executive Overview</text>
-<rect x="440" y="10" width="76" height="22" rx="11" fill="#F0E1CC"/><text x="478" y="25" font-size="10.5" text-anchor="middle" fill="#3A2417" font-weight="600">Region ▾</text>
-<rect x="524" y="10" width="96" height="22" rx="11" fill="#F0E1CC"/><text x="572" y="25" font-size="10.5" text-anchor="middle" fill="#3A2417" font-weight="600">This year ▾</text>
-<rect x="20" y="48" width="141" height="64" rx="12" fill="#FFF3E6" stroke="#EBD7BE"/>
-<text x="32" y="68" font-size="10.5" fill="#6B4A38" font-weight="600">Sales</text>
-<text x="32" y="94" font-size="22" font-weight="700" fill="#3A2417" font-family="Fraunces,Georgia,serif">128K</text>
-<text x="149" y="104" font-size="10" text-anchor="end" fill="#4F6339" font-weight="700">▲ 8.2%</text>
-<rect x="173" y="48" width="141" height="64" rx="12" fill="#FFF3E6" stroke="#EBD7BE"/>
-<text x="185" y="68" font-size="10.5" fill="#6B4A38" font-weight="600">Profit</text>
-<text x="185" y="94" font-size="22" font-weight="700" fill="#3A2417" font-family="Fraunces,Georgia,serif">31K</text>
-<text x="302" y="104" font-size="10" text-anchor="end" fill="#4F6339" font-weight="700">▲ 4.1%</text>
-<rect x="326" y="48" width="141" height="64" rx="12" fill="#FFF3E6" stroke="#EBD7BE"/>
-<text x="338" y="68" font-size="10.5" fill="#6B4A38" font-weight="600">Orders</text>
-<text x="338" y="94" font-size="22" font-weight="700" fill="#3A2417" font-family="Fraunces,Georgia,serif">2,140</text>
-<text x="455" y="104" font-size="10" text-anchor="end" fill="#4F6339" font-weight="700">▲ 6.5%</text>
-<rect x="479" y="48" width="141" height="64" rx="12" fill="#FFF3E6" stroke="#EBD7BE"/>
-<text x="491" y="68" font-size="10.5" fill="#6B4A38" font-weight="600">Stock value</text>
-<text x="491" y="94" font-size="22" font-weight="700" fill="#3A2417" font-family="Fraunces,Georgia,serif">86K</text>
-<text x="608" y="104" font-size="10" text-anchor="end" fill="#9B3A1E" font-weight="700">▼ 1.3%</text>
-<rect x="20" y="124" width="300" height="276" rx="14" fill="#FFF8EE" stroke="#EBD7BE"/>
-<text x="34" y="146" font-size="12" font-weight="700" fill="#3A2417">Actual vs planned</text>
-<rect x="214" y="136" width="9" height="9" rx="2" fill="#E4CFB3"/><text x="227" y="145" font-size="9.5" fill="#6B4A38">Plan</text><rect x="258" y="136" width="9" height="9" rx="2" fill="#B4482A"/><text x="271" y="145" font-size="9.5" fill="#6B4A38">Actual</text>
-<line x1="34" x2="306" y1="372" y2="372" stroke="#EBD7BE" stroke-dasharray="3 4"/>
-<line x1="34" x2="306" y1="322" y2="322" stroke="#EBD7BE" stroke-dasharray="3 4"/>
-<line x1="34" x2="306" y1="272" y2="272" stroke="#EBD7BE" stroke-dasharray="3 4"/>
-<line x1="34" x2="306" y1="222" y2="222" stroke="#EBD7BE" stroke-dasharray="3 4"/>
-<rect x="46" y="270" width="15" height="102" rx="3" fill="#E4CFB3"/>
-<rect x="63" y="278" width="15" height="94" rx="3" fill="#B4482A"/>
-<text x="62" y="389" font-size="10" text-anchor="middle" fill="#6B4A38">Jan</text>
-<rect x="90" y="256" width="15" height="116" rx="3" fill="#E4CFB3"/>
-<rect x="107" y="250" width="15" height="122" rx="3" fill="#B4482A"/>
-<text x="106" y="389" font-size="10" text-anchor="middle" fill="#6B4A38">Feb</text>
-<rect x="134" y="250" width="15" height="122" rx="3" fill="#E4CFB3"/>
-<rect x="151" y="253" width="15" height="119" rx="3" fill="#B4482A"/>
-<text x="150" y="389" font-size="10" text-anchor="middle" fill="#6B4A38">Mar</text>
-<rect x="178" y="236" width="15" height="136" rx="3" fill="#E4CFB3"/>
-<rect x="195" y="222" width="15" height="150" rx="3" fill="#B4482A"/>
-<text x="194" y="389" font-size="10" text-anchor="middle" fill="#6B4A38">Apr</text>
-<rect x="222" y="228" width="15" height="144" rx="3" fill="#E4CFB3"/>
-<rect x="239" y="233" width="15" height="139" rx="3" fill="#B4482A"/>
-<text x="238" y="389" font-size="10" text-anchor="middle" fill="#6B4A38">May</text>
-<rect x="266" y="219" width="15" height="153" rx="3" fill="#E4CFB3"/>
-<rect x="283" y="209" width="15" height="163" rx="3" fill="#B4482A"/>
-<text x="282" y="389" font-size="10" text-anchor="middle" fill="#6B4A38">Jun</text>
-<rect x="332" y="124" width="288" height="132" rx="14" fill="#FFF8EE" stroke="#EBD7BE"/>
-<text x="346" y="146" font-size="12" font-weight="700" fill="#3A2417">Revenue trend</text>
-<polygon points="350,240 350,238 380,233 409,237 438,221 468,225 498,210 527,214 556,199 586,202 616,191 616,240" fill="rgba(229,138,111,.25)"/>
-<polyline points="350,238 380,233 409,237 438,221 468,225 498,210 527,214 556,199 586,202 616,191" fill="none" stroke="#B4482A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="616" cy="191" r="5" fill="#B4482A" stroke="#FFF8EE" stroke-width="2"/>
-<rect x="332" y="268" width="288" height="132" rx="14" fill="#FFF8EE" stroke="#EBD7BE"/>
-<text x="346" y="290" font-size="12" font-weight="700" fill="#3A2417">Sales by category</text>
-<circle cx="392" cy="346" r="32" fill="none" stroke="#B4482A" stroke-width="16" stroke-dasharray="78.4 122.6" stroke-dashoffset="0.0" transform="rotate(-90 392 346)"/>
-<circle cx="392" cy="346" r="32" fill="none" stroke="#E58A6F" stroke-width="16" stroke-dasharray="58.3 142.7" stroke-dashoffset="-80.4" transform="rotate(-90 392 346)"/>
-<circle cx="392" cy="346" r="32" fill="none" stroke="#D9A441" stroke-width="16" stroke-dasharray="38.2 162.8" stroke-dashoffset="-140.7" transform="rotate(-90 392 346)"/>
-<circle cx="392" cy="346" r="32" fill="none" stroke="#B9C79F" stroke-width="16" stroke-dasharray="18.1 183.0" stroke-dashoffset="-181.0" transform="rotate(-90 392 346)"/>
-<rect x="460" y="318" width="10" height="10" rx="3" fill="#B4482A"/><text x="477" y="327" font-size="11" fill="#3A2417">Category A</text><text x="604" y="327" font-size="11" text-anchor="end" fill="#6B4A38" font-weight="700">40%</text>
-<rect x="460" y="338" width="10" height="10" rx="3" fill="#E58A6F"/><text x="477" y="347" font-size="11" fill="#3A2417">Category B</text><text x="604" y="347" font-size="11" text-anchor="end" fill="#6B4A38" font-weight="700">30%</text>
-<rect x="460" y="358" width="10" height="10" rx="3" fill="#D9A441"/><text x="477" y="367" font-size="11" fill="#3A2417">Category C</text><text x="604" y="367" font-size="11" text-anchor="end" fill="#6B4A38" font-weight="700">20%</text>
-<rect x="460" y="378" width="10" height="10" rx="3" fill="#B9C79F"/><text x="477" y="387" font-size="11" fill="#3A2417">Others</text><text x="604" y="387" font-size="11" text-anchor="end" fill="#6B4A38" font-weight="700">10%</text>
-</svg></div>
-        <div class="areas"><div class="chips">
-          <span class="chip">Executive KPI</span><span class="chip">Sales &amp; revenue</span><span class="chip">Profitability</span><span class="chip">Inventory</span><span class="chip">Production</span><span class="chip">Projects</span><span class="chip">Supply chain</span><span class="chip">Operations</span><span class="chip">Actual vs planned</span><span class="chip">Trends</span><span class="chip">Drill-through</span>
-        </div></div>
-      </div>
-    </article>
-
-    <!-- Case 2: Automation -->
-    <article class="case wide auto rv" id="case-automation">
-      <div class="auto-head">
-        <div>
-          <div class="case-top"><span class="tag">Automation</span><span class="tag alt">Google Workspace</span></div>
-          <h3>Business Process Automation with Google Apps Script</h3>
-          <p class="audience" style="margin-bottom:0">For small businesses, startups, service providers and trading companies that run on Google Workspace.</p>
-        </div>
-        <span class="vis-label" style="margin:0">12 automation use cases</span>
-      </div>
-      <div class="auto-grid">
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></div><h4>Email automation</h4><p>Notifications, reminders, follow-ups, scheduled and personalised bulk emails.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg></div><h4>Google Sheets automation</h4><p>Automatic data entry, validation, calculations, record updates and reports.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></div><h4>CRM automation</h4><p>Lead assignment, follow-up reminders, status updates and customer notifications.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-box"/></svg></div><h4>Inventory automation</h4><p>Stock updates, low-stock alerts, movement tracking and inventory reports.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-cal"/></svg></div><h4>Attendance automation</h4><p>Daily records, monthly summaries, absence notifications and working hours.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-report"/></svg></div><h4>Report automation</h4><p>Daily, weekly and monthly reports generated and emailed automatically.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-approve"/></svg></div><h4>Approval workflows</h4><p>Leave, purchase and expense approvals with manager notifications.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-form"/></svg></div><h4>Form automation</h4><p>Process Google Forms, store responses, create unique IDs and notify departments.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-tasks"/></svg></div><h4>Task management automation</h4><p>Assignments, deadlines, pending-task reminders and completion alerts.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg></div><h4>Document automation</h4><p>Invoices, quotations, certificates and PDFs generated from templates.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-link"/></svg></div><h4>Data integration</h4><p>Connect Gmail, Drive, Forms, Calendar and external APIs.</p></div>
-        <div class="ac"><div class="ic"><svg class="ico" aria-hidden="true"><use href="#i-refresh"/></svg></div><h4>Dashboard automation</h4><p>Auto-refreshed reporting data and up-to-date performance summaries.</p></div>
-      </div>
-      <div class="auto-cols">
-        <div class="blk"><h4>The problem</h4><p>Teams lose hours to repetitive tasks like updating sheets, sending emails, building reports and chasing approvals. Manual processes cause delays, inconsistent information and human error.</p></div>
-        <div class="blk"><h4>What I built</h4><p>Custom automations that connect your Google Workspace apps and run your repetitive workflows on their own, from simple reminders to multi-step approvals and generated documents.</p>
-          <div class="blk" style="margin-top:14px"><h4>My role</h4><p>Understanding requirements, designing the workflow, writing the Apps Script, integrating Workspace apps, testing and implementing.</p></div></div>
-        <div>
-          <div class="blk" style="margin-top:0"><h4>Tools</h4><div class="chips"><span class="chip t">Apps Script (JavaScript)</span><span class="chip t">Sheets</span><span class="chip t">Forms</span><span class="chip t">Gmail</span><span class="chip t">Drive</span><span class="chip t">Docs</span><span class="chip t">Calendar</span><span class="chip t">HTML / CSS / JS</span><span class="chip t">REST APIs</span></div></div>
-          <div class="blk gap"><h4>Business value</h4><p>Less repetitive manual work, more consistent processes, faster reporting, better data management and timely notifications.</p></div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Case 3: Inventory -->
-    <article class="case flip rv" id="case-inventory">
-      <div class="case-text">
-        <div class="case-top"><span class="tag">Dashboards</span><span class="tag alt">Trackers</span></div>
-        <h3>Inventory Tracker &amp; Management Dashboard</h3>
-        <p class="audience">For a trading / inventory-based business managing many products and stock movements.</p>
-        <div class="blk"><h4>The problem</h4><p>The business needed an organised way to track stock in and out, see available quantities, spot low and out-of-stock items and keep accurate records. Doing it manually made tracking and reporting difficult.</p></div>
-        <div class="blk"><h4>What I built</h4>
-          <ul>
-            <li>A Google Sheets &amp; Excel tracker with product-wise and category-wise tracking</li>
-            <li>Stock In / Stock Out entries with automatic current stock</li>
-            <li>Low-stock and out-of-stock alerts</li>
-            <li>Inventory summaries and stock movement reports</li>
-            <li>Structured data entry with data validation and conditional formatting</li>
-            <li>An interactive Power BI dashboard: total stock, inventory value, warehouse-level analysis, low-stock monitoring and product movement</li>
-          </ul></div>
-        <div class="blk"><h4>Tools</h4><div class="chips"><span class="chip t">Google Sheets</span><span class="chip t">Excel</span><span class="chip t">Formulas</span><span class="chip t">Conditional formatting</span><span class="chip t">Data validation</span><span class="chip t">Power BI</span></div></div>
-        <div class="blk"><h4>Business value</h4><p>Simpler inventory management, clearer stock visibility, less dependence on manual tracking and better-informed inventory decisions.</p></div>
-      </div>
-      <div class="case-vis">
-        <span class="vis-label">Demo with sample data</span>
-        <div class="vis">
-          <div class="kpis"><div class="kpi"><small>TOTAL STOCK</small><b>4,820</b></div><div class="kpi"><small>LOW STOCK</small><b>2</b></div><div class="kpi"><small>OUT OF STOCK</small><b>1</b></div></div>
-          <div class="scroll-x"><table class="tbl">
-            <thead><tr><th>Product</th><th class="n">In</th><th class="n">Out</th><th class="n">Stock</th><th>Level</th><th>Status</th></tr></thead>
-            <tbody>
-              <tr><td>Item A-101</td><td class="n">500</td><td class="n">320</td><td class="n">180</td><td><div class="bar"><i style="width:72%"></i></div></td><td><span class="st ok">In stock</span></td></tr>
-              <tr><td>Item B-204</td><td class="n">240</td><td class="n">228</td><td class="n">12</td><td><div class="bar"><i style="width:9%"></i></div></td><td><span class="st low">Low stock</span></td></tr>
-              <tr><td>Item C-310</td><td class="n">300</td><td class="n">190</td><td class="n">110</td><td><div class="bar"><i style="width:55%"></i></div></td><td><span class="st ok">In stock</span></td></tr>
-              <tr><td>Item D-415</td><td class="n">120</td><td class="n">120</td><td class="n">0</td><td><div class="bar"><i style="width:0%"></i></div></td><td><span class="st out">Out of stock</span></td></tr>
-              <tr><td>Item E-522</td><td class="n">400</td><td class="n">385</td><td class="n">15</td><td><div class="bar"><i style="width:11%"></i></div></td><td><span class="st low">Low stock</span></td></tr>
-            </tbody></table></div>
-          <div class="mv" aria-hidden="true"><span style="height:55%"></span><span class="o" style="height:35%"></span><span style="height:70%"></span><span class="o" style="height:50%"></span><span style="height:62%"></span><span class="o" style="height:40%"></span><span style="height:85%"></span><span class="o" style="height:58%"></span><span style="height:66%"></span><span class="o" style="height:44%"></span></div>
-          <div class="mv-l"><span>Stock movement: <b style="color:#4F6339">in</b> / <b style="color:#B4482A">out</b></span><span>Sample period</span></div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Case 4: Attendance -->
-    <article class="case rv" id="case-attendance">
-      <div class="case-text">
-        <div class="case-top"><span class="tag">Trackers</span><span class="tag alt">Sheets &amp; Excel</span></div>
-        <h3>Employee Attendance Tracker</h3>
-        <p class="audience">For a small or medium-sized business managing attendance, working hours and leave.</p>
-        <div class="blk"><h4>The problem</h4><p>The business needed a structured way to record daily attendance, spot late arrivals and absences, calculate working hours and keep leave records. Manual tracking made reporting slow and invited data-entry errors.</p></div>
-        <div class="blk"><h4>What I built</h4>
-          <ul>
-            <li>Employee master data and daily attendance recording</li>
-            <li>Present, Absent, Half-Day and Leave tracking</li>
-            <li>Monthly summaries and employee-wise reports</li>
-            <li>Working days and attendance % calculations</li>
-            <li>Leave tracking, formula automation and conditional formatting</li>
-          </ul></div>
-        <div class="blk"><h4>Tools</h4><div class="chips"><span class="chip t">Google Sheets</span><span class="chip t">Excel</span><span class="chip t">Formulas</span><span class="chip t">Data validation</span><span class="chip t">Conditional formatting</span><span class="chip t">Pivot tables</span></div></div>
-        <div class="blk"><h4>Business value</h4><p>Simpler daily attendance, fewer repetitive manual calculations, more accurate records and easier monthly reporting for management.</p></div>
-      </div>
-      <div class="case-vis">
-        <span class="vis-label">Demo with sample data</span>
-        <div class="vis">
-<div class="att" role="table" aria-label="Sample attendance grid">
-<div class="h" style="text-align:left">Day</div>
-<div class="h">1</div>
-<div class="h">2</div>
-<div class="h">3</div>
-<div class="h">4</div>
-<div class="h">5</div>
-<div class="h">6</div>
-<div class="h">7</div>
-<div class="h">8</div>
-<div class="h">Att. %</div>
-<div class="nm">Employee 1</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="pc">100%</div>
-<div class="nm">Employee 2</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c A">A</div>
-<div class="c L">L</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="pc">75%</div>
-<div class="nm">Employee 3</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c H">H</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="pc">94%</div>
-<div class="nm">Employee 4</div>
-<div class="c P">P</div>
-<div class="c L">L</div>
-<div class="c L">L</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="pc">75%</div>
-<div class="nm">Employee 5</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c A">A</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c H">H</div>
-<div class="c P">P</div>
-<div class="pc">81%</div>
-<div class="nm">Employee 6</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c P">P</div>
-<div class="c A">A</div>
-<div class="pc">88%</div>
-</div>
-          <div class="legend"><span><i style="background:#DDE7CE"></i>P Present</span><span><i style="background:#F6CFC4"></i>A Absent</span><span><i style="background:#FBE3AE"></i>H Half-Day</span><span><i style="background:#E5D5F0"></i>L Leave</span></div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Case 5: CRM -->
-    <article class="case flip rv" id="case-crm">
-      <div class="case-text">
-        <div class="case-top"><span class="tag">Web app</span><span class="tag alt">MERN + Apps Script</span></div>
-        <h3>Customer Relationship Management (CRM) System</h3>
-        <p class="audience">For a small or medium-sized business that needed one central place for customers and leads.</p>
-        <div class="blk"><h4>The problem</h4><p>Customer records, leads and follow-ups were spread across spreadsheets and separate tools, making it hard to track sales activity and manage relationships efficiently.</p></div>
-        <div class="blk"><h4>What I built</h4>
-          <ul>
-            <li>Customer information and contact management</li>
-            <li>Lead management with status tracking</li>
-            <li>Follow-ups, activity tracking and interaction history</li>
-            <li>Automated workflows and notifications</li>
-            <li>Search, filtering and a friendly, easy-to-use interface</li>
-          </ul></div>
-        <div class="blk"><h4>Tools</h4><div class="chips"><span class="chip t">Google Apps Script</span><span class="chip t">React.js</span><span class="chip t">Node.js</span><span class="chip t">Express.js</span><span class="chip t">MongoDB</span></div></div>
-        <div class="blk"><h4>Business value</h4><p>Customer information in one place, simpler lead tracking, better follow-up management and less repetitive admin work.</p></div>
-      </div>
-      <div class="case-vis">
-        <span class="vis-label">Demo with sample data</span>
-        <div class="vis">
-          <div class="search"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Search leads, customers, notes&hellip;</div>
-          <div class="kan">
-            <div class="col"><h5>New <span>2</span></h5><div class="lead-card">Sample Lead A<small>Web enquiry</small></div><div class="lead-card">Sample Lead B<small>Referral</small></div></div>
-            <div class="col"><h5>Contacted <span>2</span></h5><div class="lead-card">Sample Lead C<small>Call done</small></div><div class="lead-card">Sample Lead D<small>Email sent</small></div></div>
-            <div class="col"><h5>Follow-up <span>1</span></h5><div class="lead-card">Sample Lead E<small>Reminder set</small></div></div>
-            <div class="col"><h5>Converted <span>1</span></h5><div class="lead-card">Sample Lead F<small>Customer</small></div></div>
-          </div>
-          <div class="timeline"><strong style="font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:#8F3519">Interaction history &middot; Sample Lead E</strong>
-            <div><i></i>Enquiry received</div><div><i></i>Intro email sent automatically</div><div><i></i>Follow-up reminder scheduled</div></div>
-        </div>
-      </div>
-    </article>
-
-    <div class="more rv">
-      <div class="ic" aria-hidden="true">+</div>
-      <div><b>Business apps &amp; automation, more on the way</b><p>I'm building other web-based business apps and automation solutions, and they'll be added here as they're completed.</p></div>
-    </div>
-    <!-- To add another project: copy any <article class="case"> block above and edit the text and visual. -->
-  </div>
-</section>
-
-<!-- Testimonials: intentionally omitted for now. When genuine client feedback is available, add a "What clients say" section here. -->
-
 <!-- 5. HOW WE WORK TOGETHER -->
-<section class="sec" id="process" style="padding-top:20px">
+<section class="sec compact" id="process">
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">How we work together</span>
@@ -989,7 +780,7 @@ a[href="#quote"]{cursor:pointer}
   </div>
 </section>
 
-<!-- 9. CONTACT -->
+<!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap">
     <div class="contact-box rv">
@@ -1093,8 +884,16 @@ a[href="#quote"]{cursor:pointer}
 </div>
 
 <footer>
-  <div class="wrap"><span>&copy; 2026 Malvisha Patel</span><span><a class="foot-link" href="tel:+917990856564">+91 79908 56564</a> &middot; <a class="foot-link" href="mailto:malvishapatel0712@gmail.com">malvishapatel0712@gmail.com</a></span></div>
+  <div class="wrap foot">
+    <span class="foot-copy">&copy; 2026 Malvisha Patel</span>
+    <div class="foot-contact">
+      <a class="foot-btn" href="tel:+917990856564"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>+91 79908 56564</span></a>
+      <a class="foot-btn" href="mailto:malvishapatel0712@gmail.com"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg><span>malvishapatel0712@gmail.com</span></a>
+    </div>
+  </div>
 </footer>
+
+<a class="wa" href="https://wa.me/917990856564?text=Hi%20Malvisha%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
 
 <script>
 (function(){
@@ -1138,7 +937,7 @@ a[href="#quote"]{cursor:pointer}
       var found=false;
       for(var i=0;i<serviceSel.options.length;i++){ if(serviceSel.options[i].text===service){serviceSel.selectedIndex=i;found=true;break;} }
       if(!found) serviceSel.value='Not sure yet / Other';
-    }
+    } else { serviceSel.value='Not sure yet / Other'; }
     modal.hidden=false; lockScroll();
     setTimeout(function(){ var n=document.getElementById('qf-name'); (n||dialog).focus(); },30);
   }
